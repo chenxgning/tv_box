@@ -1,1 +1,2 @@
 
+https://gh-proxy.com/https://raw.githubusercontent.com/noimank/tvbox/main/tvboxmuti.json
